@@ -1,0 +1,19 @@
+Package: com.27studios.siriclassic
+Name: SiriClassic
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: The iOS 6 Siri interface on modern Siri: linen, the metal microphone, classic bubbles and cards, with Siri's real brain underneath.
+Maintainer: 27Studios
+Author: 27Studios
+Section: Tweaks
+Depends: firmware (>= 17.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.siriclassic.tweak
+Replaces: com.siriclassic.tweak
+Installed-Size: 916
+Filename: debs/com.27studios.siriclassic_1.0.0_iphoneos-arm64.deb
+Size: 145062
+MD5sum: 6a199fe689b644ad39ccc46b9a2a5be0
+SHA1: a17d00c8f9d479ebb7ea43f3f0f164f432709ad5
+SHA256: d520c893ce6b3e2c5c728e1c9d09df6087202d83f47493324befd900ed392050
+Icon: https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/icon.png
+SileoDepiction: https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/depiction.json

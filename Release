@@ -1,0 +1,19 @@
+Origin: 27Tweaks
+Label: 27Tweaks
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Tweaks by 27Studios
+Date: Mon, 30 Nov 2026 23:06:42 GMT
+MD5Sum:
+ 2543f648f5e9b30bdae3af29a7edb07d 910 Packages
+ efb6d86c97a4515d0a843e3898968e32 529 Packages.gz
+ 7f727fdcb5114e8e6837f71d1c47d4d5 605 Packages.bz2
+ 3c178255f1cc4a384b7f32f41de4740f 608 Packages.xz
+SHA256:
+ f009f7632d9cb71945a586b94eee4fe97ffb79582c28a6b27c619def3865d3e4 910 Packages
+ 3e6efd458884202814440e427c12a3641d761b17ddc629926cd2ead0a548ece6 529 Packages.gz
+ 4860e690567572a79ead7d4f0566cc080f9604b2e240493b7de59c777cd2e51c 605 Packages.bz2
+ 6fe1b37a25861e91d2b84beecbe431d3db1d5be99b256d84fa76a680fc5c75c5 608 Packages.xz

@@ -1,0 +1,97 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#8A55F0",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "The iOS 6 Siri interface on modern Siri.",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 10,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/scene1_tray.png",
+              "accessibilityText": "Siri rising over the home screen with the classic linen tray"
+            },
+            {
+              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/scene2_weather.png",
+              "accessibilityText": "A weather answer with classic bubbles and the iOS 6 weather card"
+            },
+            {
+              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/scene3_help.png",
+              "accessibilityText": "The classic list of things you can say"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "SiriClassic gives modern Siri the look and feel it had in 2012, while Siri itself stays exactly as capable as it is today."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**What you get**"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- The dark linen sheet, rising from the bottom and pushing your screen up\n- The metal microphone button, glowing with your voice, with the ring of light while Siri thinks\n- Your words in quotes and Siri's replies in classic speech bubbles\n- Classic cards for weather, the time, sports scores and answers\n- The Samantha voice\n- A Settings pane with a switch for every part"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Sounds**"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "SiriClassic ships no Apple recordings. Put your own files named begin, end, cancel and nomatch (caf, wav, aiff or m4a) in `/var/jb/Library/SiriClassic/Sounds` and they are used."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Good to know**"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Interactive results such as confirmations, lists and running timers keep Siri's own views, so nothing stops working.\n- Turn it off at any time in Settings, or by creating the file `/var/jb/Library/SiriClassic/disabled`."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Made for rootless jailbreaks on iOS 17. Developed and tested on an iPhone 12 Pro Max, iOS 17.1.2, Dopamine with ElleKit."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "27Studios"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "First release."
+        }
+      ]
+    }
+  ]
+}

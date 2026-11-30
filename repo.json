@@ -1,0 +1,10 @@
+{
+  "name": "27Tweaks",
+  "author": "27Studios",
+  "description": "Tweaks by 27Studios",
+  "base_url": "https://davishann15-commits.github.io/27Tweaks",
+  "tint": "#8A55F0",
+  "architectures": [
+    "iphoneos-arm64"
+  ]
+}

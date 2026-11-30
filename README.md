@@ -1,0 +1,37 @@
+# 27Tweaks
+
+The package repo for tweaks by 27Studios. It is a plain static site: any web host that
+serves these files as they are (GitHub Pages, for instance) makes it a source that Sileo
+and Zebra can add.
+
+## Layout
+
+| Path | What it is |
+| --- | --- |
+| `debs/` | The packages themselves |
+| `depictions/<package id>/` | Each package's icon, screenshots and `meta.json` (the text of its page) |
+| `Packages`, `Packages.*`, `Release` | The index package managers read. Generated; do not edit |
+| `index.html` | A landing page with "Add to Sileo / Zebra" buttons. Generated |
+| `CydiaIcon.png` | The repo's icon |
+| `repo.json` | Repo name, description and public address |
+
+## Adding or updating a package
+
+    tools/add_package.sh path/to/package.deb
+
+This copies the file into `debs/`, rebuilds the index and checks it. To give a package a
+page, add `depictions/<package id>/meta.json` (see SiriClassic's for the shape), an
+`icon.png` and screenshots.
+
+## Publishing
+
+1. Put the public address in `repo.json` as `base_url`, without a trailing slash.
+2. Run `tools/build_repo.py --check`.
+3. Upload the whole folder to that address.
+
+Until `base_url` is set the index is valid but carries no icons or package pages,
+because package managers need absolute URLs for those.
+
+## Packages
+
+- **SiriClassic** — the iOS 6 Siri interface on modern Siri. Rootless, iOS 17.

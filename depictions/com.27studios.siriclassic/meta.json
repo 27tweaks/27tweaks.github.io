@@ -1,0 +1,21 @@
+{
+  "tagline": "The iOS 6 Siri interface on modern Siri.",
+  "screenshots": [
+    { "file": "screenshots/scene1_tray.png", "text": "Siri rising over the home screen with the classic linen tray" },
+    { "file": "screenshots/scene2_weather.png", "text": "A weather answer with classic bubbles and the iOS 6 weather card" },
+    { "file": "screenshots/scene3_help.png", "text": "The classic list of things you can say" }
+  ],
+  "description": [
+    "SiriClassic gives modern Siri the look and feel it had in 2012, while Siri itself stays exactly as capable as it is today.",
+    "**What you get**",
+    "- The dark linen sheet, rising from the bottom and pushing your screen up\n- The metal microphone button, glowing with your voice, with the ring of light while Siri thinks\n- Your words in quotes and Siri's replies in classic speech bubbles\n- Classic cards for weather, the time, sports scores and answers\n- The Samantha voice\n- A Settings pane with a switch for every part",
+    "**Sounds**",
+    "SiriClassic ships no Apple recordings. Put your own files named begin, end, cancel and nomatch (caf, wav, aiff or m4a) in `/var/jb/Library/SiriClassic/Sounds` and they are used.",
+    "**Good to know**",
+    "- Interactive results such as confirmations, lists and running timers keep Siri's own views, so nothing stops working.\n- Turn it off at any time in Settings, or by creating the file `/var/jb/Library/SiriClassic/disabled`.",
+    "Made for rootless jailbreaks on iOS 17. Developed and tested on an iPhone 12 Pro Max, iOS 17.1.2, Dopamine with ElleKit."
+  ],
+  "changelog": [
+    { "version": "1.0.0", "notes": "First release." }
+  ]
+}
