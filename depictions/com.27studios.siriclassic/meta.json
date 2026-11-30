@@ -1,9 +1,18 @@
 {
   "tagline": "The iOS 6 Siri interface on modern Siri.",
   "screenshots": [
-    { "file": "screenshots/scene1_tray.png", "text": "Siri rising over the home screen with the classic linen tray" },
-    { "file": "screenshots/scene2_weather.png", "text": "A weather answer with classic bubbles and the iOS 6 weather card" },
-    { "file": "screenshots/scene3_help.png", "text": "The classic list of things you can say" }
+    {
+      "file": "screenshots/scene1_tray.png",
+      "text": "Siri rising over the home screen with the classic linen tray"
+    },
+    {
+      "file": "screenshots/scene2_weather.png",
+      "text": "A weather answer with classic bubbles and the iOS 6 weather card"
+    },
+    {
+      "file": "screenshots/scene3_help.png",
+      "text": "The classic list of things you can say"
+    }
   ],
   "description": [
     "SiriClassic gives modern Siri the look and feel it had in 2012, while Siri itself stays exactly as capable as it is today.",
@@ -16,6 +25,13 @@
     "Made for rootless jailbreaks on iOS 17. Developed and tested on an iPhone 12 Pro Max, iOS 17.1.2, Dopamine with ElleKit."
   ],
   "changelog": [
-    { "version": "1.0.0", "notes": "First release." }
+    {
+      "version": "1.0.1",
+      "notes": "Siri's own start and stop beeps are now silenced when your classic sound files are in place, so each cue is heard once."
+    },
+    {
+      "version": "1.0.0",
+      "notes": "First release."
+    }
   ]
 }

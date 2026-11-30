@@ -69,7 +69,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -82,6 +82,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Siri's own start and stop beeps are now silenced when your classic sound files are in place, so each cue is heard once."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.0",
