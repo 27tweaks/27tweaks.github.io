@@ -35,3 +35,11 @@ because package managers need absolute URLs for those.
 ## Packages
 
 - **SiriClassic** — the iOS 6 Siri interface on modern Siri. Rootless, iOS 17.
+
+### SiriClassic
+
+Captured on an iPhone 12 Pro Max, iOS 17.1.2.
+
+| The tray | Things you can say | Settings |
+| --- | --- | --- |
+| <img src="depictions/com.27studios.siriclassic/screenshots/tray.jpg" width="240" alt="Siri rising over the home screen with the classic linen tray"> | <img src="depictions/com.27studios.siriclassic/screenshots/help.jpg" width="240" alt="The classic list of things you can say"> | <img src="depictions/com.27studios.siriclassic/screenshots/settings.jpg" width="240" alt="The SiriClassic settings pane"> |

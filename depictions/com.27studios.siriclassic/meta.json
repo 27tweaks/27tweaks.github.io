@@ -2,16 +2,20 @@
   "tagline": "The iOS 6 Siri interface on modern Siri.",
   "screenshots": [
     {
-      "file": "screenshots/scene1_tray.png",
+      "file": "screenshots/tray.jpg",
       "text": "Siri rising over the home screen with the classic linen tray"
     },
     {
-      "file": "screenshots/scene2_weather.png",
-      "text": "A weather answer with classic bubbles and the iOS 6 weather card"
+      "file": "screenshots/help.jpg",
+      "text": "The classic list of things you can say"
     },
     {
-      "file": "screenshots/scene3_help.png",
-      "text": "The classic list of things you can say"
+      "file": "screenshots/settings.jpg",
+      "text": "The settings pane, with a switch for every part"
+    },
+    {
+      "file": "screenshots/scene2_weather.png",
+      "text": "A weather answer with classic bubbles and the iOS 6 weather card (drawn from the tweak's interface code, not a device capture)"
     }
   ],
   "description": [
@@ -25,6 +29,10 @@
     "Made for rootless jailbreaks on iOS 17. Developed and tested on an iPhone 12 Pro Max, iOS 17.1.2, Dopamine with ElleKit."
   ],
   "changelog": [
+    {
+      "version": "1.0.2",
+      "notes": "Siri's own start tone is no longer heard on top of yours with AirPods, headphones or CarPlay. The haptic tick on the phone's own speaker is unchanged."
+    },
     {
       "version": "1.0.1",
       "notes": "Siri's own start and stop beeps are now silenced when your classic sound files are in place, so each cue is heard once."
