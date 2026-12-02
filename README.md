@@ -4,6 +4,13 @@ The package repo for tweaks by 27Studios. It is a plain static site: any web hos
 serves these files as they are (GitHub Pages, for instance) makes it a source that Sileo
 and Zebra can add.
 
+## Add this repo
+
+    https://davishann15-commits.github.io/27Tweaks/
+
+Open that address on the phone for one-tap **Add to Sileo** and **Add to Zebra** buttons,
+or add it by hand under Sources in your package manager.
+
 ## Layout
 
 | Path | What it is |
