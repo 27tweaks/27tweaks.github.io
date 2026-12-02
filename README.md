@@ -6,7 +6,7 @@ and Zebra can add.
 
 ## Add this repo
 
-    https://davishann15-commits.github.io/27Tweaks/
+    https://27tweaks.github.io/
 
 Open that address on the phone for one-tap **Add to Sileo** and **Add to Zebra** buttons,
 or add it by hand under Sources in your package manager.

@@ -18,19 +18,19 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/tray.jpg",
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/tray.jpg",
               "accessibilityText": "Siri rising over the home screen with the classic linen tray"
             },
             {
-              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/help.jpg",
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/help.jpg",
               "accessibilityText": "The classic list of things you can say"
             },
             {
-              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/settings.jpg",
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/settings.jpg",
               "accessibilityText": "The settings pane, with a switch for every part"
             },
             {
-              "url": "https://davishann15-commits.github.io/27Tweaks/depictions/com.27studios.siriclassic/screenshots/scene2_weather.png",
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/scene2_weather.png",
               "accessibilityText": "A weather answer with classic bubbles and the iOS 6 weather card (drawn from the tweak's interface code, not a device capture)"
             }
           ]
