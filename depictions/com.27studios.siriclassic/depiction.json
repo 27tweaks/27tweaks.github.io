@@ -53,7 +53,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "SiriClassic ships no Apple recordings. Put your own files named begin, end, cancel and nomatch (caf, wav, aiff or m4a) in `/var/jb/Library/SiriClassic/Sounds` and they are used."
+          "markdown": "The classic Siri sounds are downloaded automatically the first time they are needed, from the iOS 6 sound archive at ios6.tamasina.com. Files of your own named begin, end, cancel and nomatch (caf, wav, aiff or m4a) in `/var/jb/Library/SiriClassic/Sounds` are always used instead. Turn off \"Download Classic Sounds\" in Settings to keep it offline."
         },
         {
           "class": "DepictionMarkdownView",
@@ -73,7 +73,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.2"
+          "text": "1.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -86,6 +86,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The classic Siri sounds now install themselves: any that are missing are downloaded automatically, so a fresh install sounds right with no setup."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.2",
