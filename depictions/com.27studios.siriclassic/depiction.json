@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "The iOS 6 Siri interface on modern Siri.",
+          "title": "Bring back the Siri of iOS 6.",
           "useBoldText": true
         },
         {
@@ -37,15 +37,15 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "SiriClassic gives modern Siri the look and feel it had in 2012, while Siri itself stays exactly as capable as it is today."
+          "markdown": "SiriClassic gives Siri back the look, feel and sound it had in iOS 6. Everything Siri can do today keeps working underneath."
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**What you get**"
+          "markdown": "**Features**"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- The dark linen sheet, rising from the bottom and pushing your screen up\n- The metal microphone button, glowing with your voice, with the ring of light while Siri thinks\n- Your words in quotes and Siri's replies in classic speech bubbles\n- Classic cards for weather, the time, sports scores and answers\n- The Samantha voice\n- A Settings pane with a switch for every part"
+          "markdown": "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather, the time, sports scores and quick answers\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6"
         },
         {
           "class": "DepictionMarkdownView",
@@ -53,7 +53,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The classic Siri sounds are downloaded automatically the first time they are needed, from the iOS 6 sound archive at ios6.tamasina.com. Files of your own named begin, end, cancel and nomatch (caf, wav, aiff or m4a) in `/var/jb/Library/SiriClassic/Sounds` are always used instead. Turn off \"Download Classic Sounds\" in Settings to keep it offline."
+          "markdown": "The original Siri sounds are downloaded automatically the first time they're needed, from the iOS 6 archive at ios6.tamasina.com. Prefer your own? Put files named begin, end, cancel and nomatch in /var/jb/Library/SiriClassic/Sounds and they're used instead."
         },
         {
           "class": "DepictionMarkdownView",
@@ -61,11 +61,15 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Interactive results such as confirmations, lists and running timers keep Siri's own views, so nothing stops working.\n- Turn it off at any time in Settings, or by creating the file `/var/jb/Library/SiriClassic/disabled`."
+          "markdown": "- Confirmations, lists and running timers still use Siri's own views, so nothing stops working\n- Every part has its own switch in Settings, and changes apply the next time you open Siri\n- Turn it all off at any time with the Enabled switch"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Made for rootless jailbreaks on iOS 17. Developed and tested on an iPhone 12 Pro Max, iOS 17.1.2, Dopamine with ElleKit."
+          "markdown": "**Requirements**"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 17 with a rootless jailbreak and ElleKit. Tested on iPhone 12 Pro Max, iOS 17.1.2, Dopamine."
         },
         {
           "class": "DepictionSeparatorView"
