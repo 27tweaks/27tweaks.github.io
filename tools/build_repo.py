@@ -96,8 +96,12 @@ def main():
             if os.path.exists(os.path.join(ROOT, 'depictions', pkg, 'icon.png')):
                 lines.append(f'Icon: {BASE}/depictions/{pkg}/icon.png')
             if meta:
-                json.dump(depiction(pkg, fields, meta), open(os.path.join(ROOT, 'depictions', pkg, 'depiction.json'), 'w'), indent=2)
-                lines.append(f'SileoDepiction: {BASE}/depictions/{pkg}/depiction.json')
+                page = json.dumps(depiction(pkg, fields, meta), indent=2)
+                open(os.path.join(ROOT, 'depictions', pkg, 'depiction.json'), 'w').write(page)
+                # Sileo keeps its own copy of a page per address and does not reload it, so the
+                # address carries a fingerprint of the page: new text means a new address.
+                stamp = hashlib.sha256(page.encode()).hexdigest()[:10]
+                lines.append(f'SileoDepiction: {BASE}/depictions/{pkg}/depiction.json?v={stamp}')
         stanzas.append('\n'.join(lines))
 
     packages = ('\n\n'.join(stanzas) + '\n').encode()
@@ -164,7 +168,7 @@ li span {{ color: #a7abb3; font-size: 0.95rem; }}
             print(f"  {f['Package']} {f['Version']}: file {'ok' if good else 'BAD'}; "
                   f"icon {'yes' if 'Icon' in f else 'no'}; page {'yes' if 'SileoDepiction' in f else 'no'}")
             for key in ('Icon', 'SileoDepiction'):
-                if key in f and not os.path.exists(os.path.join(ROOT, f[key][len(BASE) + 1:])): ok = False; print('   missing', f[key])
+                if key in f and not os.path.exists(os.path.join(ROOT, f[key][len(BASE) + 1:].split('?')[0])): ok = False; print('   missing', f[key])
         rel = open(os.path.join(ROOT, 'Release')).read()
         for name, data in index.items():
             if f' {hashlib.sha256(data).hexdigest()} {len(data)} {name}' not in rel: ok = False; print('Release lacks', name)
