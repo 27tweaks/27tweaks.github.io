@@ -62,10 +62,21 @@ def depiction(pkg, fields, meta):
     views += [{'class': 'DepictionSeparatorView'},
               {'class': 'DepictionTableTextView', 'title': 'Version', 'text': fields.get('Version', '')},
               {'class': 'DepictionTableTextView', 'title': 'Developer', 'text': fields.get('Author', CONF['author'])}]
+    log = meta.get('changelog', [])
+    if log and log[0].get('date'):
+        views.append({'class': 'DepictionTableTextView', 'title': 'Updated', 'text': log[0]['date']})
+    if fields.get('Installed-Size'):
+        kb = int(fields['Installed-Size'])
+        views.append({'class': 'DepictionTableTextView', 'title': 'Size', 'text': f'{kb} KB' if kb < 1024 else f'{kb / 1024:.1f} MB'})
+    for row in meta.get('info', []):
+        views.append({'class': 'DepictionTableTextView', 'title': row['title'], 'text': row['text']})
     changes = []
-    for entry in meta.get('changelog', []):
-        changes += [{'class': 'DepictionSubheaderView', 'title': entry['version'], 'useBoldText': True},
-                    {'class': 'DepictionMarkdownView', 'markdown': entry['notes']}]
+    for entry in log:
+        title = entry['version'] + (f" \u2014 {entry['date']}" if entry.get('date') else '')
+        changes += [{'class': 'DepictionSubheaderView', 'title': title, 'useBoldText': True},
+                    {'class': 'DepictionMarkdownView', 'markdown': entry['notes']},
+                    {'class': 'DepictionSeparatorView'}]
+    if changes: changes.pop()
     return {'minVersion': '0.1', 'class': 'DepictionTabView', 'tintColor': CONF.get('tint', '#8A55F0'),
             'tabs': [{'tabname': 'Details', 'class': 'DepictionStackView', 'views': views},
                      {'tabname': 'Changelog', 'class': 'DepictionStackView', 'views': changes}]}

@@ -45,6 +45,11 @@ because package managers need absolute URLs for those.
 
 ### SiriClassic
 
+**Latest: 1.0.4** (December 2, 2026): every kind of answer now looks like iOS 6, with new classic cards for the week's
+weather, world clocks, alarms, stocks, sums and translations, and Siri's other results dressed as iOS 6 cards.
+Fixes answers disappearing after Siri speaks, doubled questions and stray tones. The full changelog is on the
+package's page in Sileo.
+
 Captured on an iPhone 12 Pro Max, iOS 17.1.2.
 
 | The tray | Things you can say | Settings |

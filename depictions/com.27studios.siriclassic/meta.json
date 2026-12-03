@@ -32,31 +32,48 @@
     "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather (with the week ahead), world clocks, alarms, sports scores, stocks, sums, translations and quick answers\n- Everything else Siri shows (places, news, films, reminders, timers, dictionary entries) wears the iOS 6 card and keeps working\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6",
     "**Sounds**",
     "The original Siri sounds are downloaded automatically the first time they're needed, from the iOS 6 archive at ios6.tamasina.com. Prefer your own? Put files named begin, end, cancel and nomatch in /var/jb/Library/SiriClassic/Sounds and they're used instead.",
+    "**How to use**",
+    "- Hold the Side button or say \"Hey Siri\" as usual: the classic sheet rises\n- Tap the microphone to ask something else, or to stop Siri listening\n- Tap the ⓘ on \"What can I help you with?\" for the list of things you can say\n- Tap above the sheet, or press the Side button, to close Siri\n- Settings → SiriClassic has a switch for each part",
     "**Good to know**",
-    "- Confirmations, lists and running timers still use Siri's own views, so nothing stops working\n- Every part has its own switch in Settings, and changes apply the next time you open Siri\n- Turn it all off at any time with the Enabled switch",
+    "- Answers SiriClassic does not redraw keep Siri's own cards, dressed in the iOS 6 style, so every button and list still works\n- Changes in Settings apply the next time you open Siri\n- Turn it all off at any time with the Enabled switch",
     "**Requirements**",
     "iOS 17 with a rootless jailbreak and ElleKit. Tested on iPhone 12 Pro Max, iOS 17.1.2, Dopamine."
   ],
   "changelog": [
     {
       "version": "1.0.4",
-      "notes": "Every kind of answer now looks like iOS 6: new classic cards for the week's weather, world clocks, alarms, stocks, sums and translations, and Siri's other results (places, news, films, reminders, timers, dictionary) dressed as iOS 6 cards in the right place in the conversation. Fixed answers disappearing a few seconds after Siri spoke, the question appearing twice, stray start and cancel tones after an answer, and speech codes such as \\pause showing in replies."
+      "date": "December 2, 2026",
+      "notes": "**Every answer in the iOS 6 look**\n- New classic cards: the week's weather with the forecast strip, world clocks, your alarms, stocks, sums (the answer shown large) and translations\n- Facts with a value read the iOS 6 way, for example \"Age: 70\"\n- \"What can you do\" shows the classic list of things you can say\n- Places, news, films, reminders, timers, dictionary entries, settings switches and Shazam keep Siri's own cards, now dressed as light iOS 6 cards and placed after your question and Siri's reply\n- Siri's buttons (\"Tell me another\", \"Open Reminders\"…) get the iOS 6 grey button\n\n**Fixes**\n- Answers no longer disappear a few seconds after Siri speaks\n- Your question no longer appears twice\n- No stray start and cancel tones after an answer\n- Speech codes such as \\pause no longer show in Siri's replies\n- A trailing space no longer pushes the closing quote onto its own line"
     },
     {
       "version": "1.0.3",
-      "notes": "The classic Siri sounds now install themselves: any that are missing are downloaded automatically, so a fresh install sounds right with no setup."
+      "date": "December 2, 2026",
+      "notes": "- The classic Siri sounds install themselves: any that are missing are downloaded automatically from the iOS 6 sound archive, so a fresh install sounds right with no setup\n- New \"Download Classic Sounds\" switch in Settings\n- Your own sound files are always used instead, and are never replaced"
     },
     {
       "version": "1.0.2",
-      "notes": "Siri's own start tone is no longer heard on top of yours with AirPods, headphones or CarPlay. The haptic tick on the phone's own speaker is unchanged."
+      "date": "November 30, 2026",
+      "notes": "- Siri's own start tone is no longer heard on top of the classic one with AirPods, headphones or CarPlay\n- The haptic tick on the phone's own speaker is unchanged"
     },
     {
       "version": "1.0.1",
-      "notes": "Siri's own start and stop beeps are now silenced when your classic sound files are in place, so each cue is heard once."
+      "date": "November 30, 2026",
+      "notes": "- Siri's own start and stop beeps are silenced when the classic sounds are in place, so each cue is heard once"
     },
     {
       "version": "1.0.0",
-      "notes": "First release."
+      "date": "November 30, 2026",
+      "notes": "- First release: the linen sheet, the glowing metal microphone, classic bubbles and cards, the Samantha voice and a Settings pane"
+    }
+  ],
+  "info": [
+    {
+      "title": "Compatibility",
+      "text": "iOS 17, rootless"
+    },
+    {
+      "title": "Price",
+      "text": "Free"
     }
   ]
 }

@@ -65,11 +65,19 @@
         },
         {
           "class": "DepictionMarkdownView",
+          "markdown": "**How to use**"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Hold the Side button or say \"Hey Siri\" as usual: the classic sheet rises\n- Tap the microphone to ask something else, or to stop Siri listening\n- Tap the \u24d8 on \"What can I help you with?\" for the list of things you can say\n- Tap above the sheet, or press the Side button, to close Siri\n- Settings \u2192 SiriClassic has a switch for each part"
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "**Good to know**"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Confirmations, lists and running timers still use Siri's own views, so nothing stops working\n- Every part has its own switch in Settings, and changes apply the next time you open Siri\n- Turn it all off at any time with the Enabled switch"
+          "markdown": "- Answers SiriClassic does not redraw keep Siri's own cards, dressed in the iOS 6 style, so every button and list still works\n- Changes in Settings apply the next time you open Siri\n- Turn it all off at any time with the Enabled switch"
         },
         {
           "class": "DepictionMarkdownView",
@@ -91,6 +99,26 @@
           "class": "DepictionTableTextView",
           "title": "Developer",
           "text": "27Studios"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Updated",
+          "text": "December 2, 2026"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Size",
+          "text": "1.0 MB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 17, rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Price",
+          "text": "Free"
         }
       ]
     },
@@ -100,48 +128,60 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.4",
+          "title": "1.0.4 \u2014 December 2, 2026",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Every kind of answer now looks like iOS 6: new classic cards for the week's weather, world clocks, alarms, stocks, sums and translations, and Siri's other results (places, news, films, reminders, timers, dictionary) dressed as iOS 6 cards in the right place in the conversation. Fixed answers disappearing a few seconds after Siri spoke, the question appearing twice, stray start and cancel tones after an answer, and speech codes such as \\pause showing in replies."
+          "markdown": "**Every answer in the iOS 6 look**\n- New classic cards: the week's weather with the forecast strip, world clocks, your alarms, stocks, sums (the answer shown large) and translations\n- Facts with a value read the iOS 6 way, for example \"Age: 70\"\n- \"What can you do\" shows the classic list of things you can say\n- Places, news, films, reminders, timers, dictionary entries, settings switches and Shazam keep Siri's own cards, now dressed as light iOS 6 cards and placed after your question and Siri's reply\n- Siri's buttons (\"Tell me another\", \"Open Reminders\"\u2026) get the iOS 6 grey button\n\n**Fixes**\n- Answers no longer disappear a few seconds after Siri speaks\n- Your question no longer appears twice\n- No stray start and cancel tones after an answer\n- Speech codes such as \\pause no longer show in Siri's replies\n- A trailing space no longer pushes the closing quote onto its own line"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.3",
+          "title": "1.0.3 \u2014 December 2, 2026",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The classic Siri sounds now install themselves: any that are missing are downloaded automatically, so a fresh install sounds right with no setup."
+          "markdown": "- The classic Siri sounds install themselves: any that are missing are downloaded automatically from the iOS 6 sound archive, so a fresh install sounds right with no setup\n- New \"Download Classic Sounds\" switch in Settings\n- Your own sound files are always used instead, and are never replaced"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.2",
+          "title": "1.0.2 \u2014 November 30, 2026",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Siri's own start tone is no longer heard on top of yours with AirPods, headphones or CarPlay. The haptic tick on the phone's own speaker is unchanged."
+          "markdown": "- Siri's own start tone is no longer heard on top of the classic one with AirPods, headphones or CarPlay\n- The haptic tick on the phone's own speaker is unchanged"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.1",
+          "title": "1.0.1 \u2014 November 30, 2026",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Siri's own start and stop beeps are now silenced when your classic sound files are in place, so each cue is heard once."
+          "markdown": "- Siri's own start and stop beeps are silenced when the classic sounds are in place, so each cue is heard once"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.0",
+          "title": "1.0.0 \u2014 November 30, 2026",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "First release."
+          "markdown": "- First release: the linen sheet, the glowing metal microphone, classic bubbles and cards, the Samantha voice and a Settings pane"
         }
       ]
     }
