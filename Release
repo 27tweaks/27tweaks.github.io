@@ -6,14 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Tweaks by 27Studios
-Date: Thu, 03 Dec 2026 00:19:37 GMT
+Date: Thu, 03 Dec 2026 01:43:12 GMT
 MD5Sum:
- dfa580136509cd9cd13911bc1709a171 883 Packages
- 8e3f047cf5cfdc5e8d11d19b9d7a96b4 523 Packages.gz
- 188ad0caa7da21fe480ea87cb34be6fa 592 Packages.bz2
- 31b60f6f6b476b77a636534297e241fe 604 Packages.xz
+ 3b296fcf82759b41d811a54aca9ee160 884 Packages
+ a60a0d8113835cdf94c93fea0f8fdd48 525 Packages.gz
+ ac3751c7806281f48a8f4bd4388ee035 585 Packages.bz2
+ b780acc32cbac066a2d63b2f8e303ed9 604 Packages.xz
 SHA256:
- 27cec38eede9bf9bb2d8c6e839a4f0e635dcb5da01a43a449ad6a6ae026ea83f 883 Packages
- 84d83602bd92574ddea785150c559e581c647ce09cd3480dfc3937f48a5eafd3 523 Packages.gz
- e5189353ae48b6e8d4cf6bca8478f45b756ca750aa334b53eb25c050245ff78a 592 Packages.bz2
- d141ed86cd90f81cd07587aa117c004806196b52a512f29584b1057ae5bf22af 604 Packages.xz
+ 631c085a4bb4fe3cb39ed21620b3b9fe1ebb0ff833df228337cb815cab63f6e5 884 Packages
+ b2608f9b60afc724c3c4b3a23e67906884aa4178b0acf2e5c247e96f9f195c38 525 Packages.gz
+ a0260dcce8dc4c0552964080e6fc857da2193d5a250c01d3b719b1b436f390dd 585 Packages.bz2
+ 74635ff43fc4c5db53a18bf1904f15fad9e09077e98907dc4e33476d27da2235 604 Packages.xz

@@ -22,16 +22,24 @@
               "accessibilityText": "Siri rising over the home screen with the classic linen tray"
             },
             {
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/weather.jpg",
+              "accessibilityText": "The iOS 6 weather card with the week ahead"
+            },
+            {
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/clock.jpg",
+              "accessibilityText": "The classic world clock"
+            },
+            {
+              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/translate.jpg",
+              "accessibilityText": "A translation as a classic card"
+            },
+            {
               "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/help.jpg",
               "accessibilityText": "The classic list of things you can say"
             },
             {
               "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/settings.jpg",
               "accessibilityText": "The settings pane, with a switch for every part"
-            },
-            {
-              "url": "https://27tweaks.github.io/depictions/com.27studios.siriclassic/screenshots/scene2_weather.png",
-              "accessibilityText": "A weather answer with classic bubbles and the iOS 6 weather card (drawn from the tweak's interface code, not a device capture)"
             }
           ]
         },
@@ -45,7 +53,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather, the time, sports scores and quick answers\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6"
+          "markdown": "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather (with the week ahead), world clocks, alarms, sports scores, stocks, sums, translations and quick answers\n- Everything else Siri shows (places, news, films, reminders, timers, dictionary entries) wears the iOS 6 card and keeps working\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6"
         },
         {
           "class": "DepictionMarkdownView",
@@ -77,7 +85,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.3"
+          "text": "1.0.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -90,6 +98,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.4",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Every kind of answer now looks like iOS 6: new classic cards for the week's weather, world clocks, alarms, stocks, sums and translations, and Siri's other results (places, news, films, reminders, timers, dictionary) dressed as iOS 6 cards in the right place in the conversation. Fixed answers disappearing a few seconds after Siri spoke, the question appearing twice, stray start and cancel tones after an answer, and speech codes such as \\pause showing in replies."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.3",

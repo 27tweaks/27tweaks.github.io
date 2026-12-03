@@ -6,22 +6,30 @@
       "text": "Siri rising over the home screen with the classic linen tray"
     },
     {
+      "file": "screenshots/weather.jpg",
+      "text": "The iOS 6 weather card with the week ahead"
+    },
+    {
+      "file": "screenshots/clock.jpg",
+      "text": "The classic world clock"
+    },
+    {
+      "file": "screenshots/translate.jpg",
+      "text": "A translation as a classic card"
+    },
+    {
       "file": "screenshots/help.jpg",
       "text": "The classic list of things you can say"
     },
     {
       "file": "screenshots/settings.jpg",
       "text": "The settings pane, with a switch for every part"
-    },
-    {
-      "file": "screenshots/scene2_weather.png",
-      "text": "A weather answer with classic bubbles and the iOS 6 weather card (drawn from the tweak's interface code, not a device capture)"
     }
   ],
   "description": [
     "SiriClassic gives Siri back the look, feel and sound it had in iOS 6. Everything Siri can do today keeps working underneath.",
     "**Features**",
-    "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather, the time, sports scores and quick answers\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6",
+    "- The dark linen sheet that slides up from the bottom of the screen\n- The metal microphone that glows as you speak, with the ring of light while Siri thinks\n- Your words in quotes and Siri's answers in classic speech bubbles\n- Classic cards for weather (with the week ahead), world clocks, alarms, sports scores, stocks, sums, translations and quick answers\n- Everything else Siri shows (places, news, films, reminders, timers, dictionary entries) wears the iOS 6 card and keeps working\n- The Samantha voice and the original Siri sounds\n- Optional: push your Home Screen up when Siri opens, just like iOS 6",
     "**Sounds**",
     "The original Siri sounds are downloaded automatically the first time they're needed, from the iOS 6 archive at ios6.tamasina.com. Prefer your own? Put files named begin, end, cancel and nomatch in /var/jb/Library/SiriClassic/Sounds and they're used instead.",
     "**Good to know**",
@@ -30,6 +38,10 @@
     "iOS 17 with a rootless jailbreak and ElleKit. Tested on iPhone 12 Pro Max, iOS 17.1.2, Dopamine."
   ],
   "changelog": [
+    {
+      "version": "1.0.4",
+      "notes": "Every kind of answer now looks like iOS 6: new classic cards for the week's weather, world clocks, alarms, stocks, sums and translations, and Siri's other results (places, news, films, reminders, timers, dictionary) dressed as iOS 6 cards in the right place in the conversation. Fixed answers disappearing a few seconds after Siri spoke, the question appearing twice, stray start and cancel tones after an answer, and speech codes such as \\pause showing in replies."
+    },
     {
       "version": "1.0.3",
       "notes": "The classic Siri sounds now install themselves: any that are missing are downloaded automatically, so a fresh install sounds right with no setup."
